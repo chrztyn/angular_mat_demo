@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', "Helvetica Neue", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  margin: 0;
+  padding: 0;
+}
+
+.center-container {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 100vh;        
+  width: 100%;              
+  padding: 0 10px;          
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 10px auto 0 auto;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 2px;
+}
+
+.form-card {
+  max-width: 520px;
+  width: 100%;
+  margin: 0; 
+  padding: 40px 35px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 24px;
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.2),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.form-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 35px 70px rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+
+
+mat-card-title {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  color: #1a1a2e;
+  margin-bottom: 24px !important;
+  text-align: center;
+  letter-spacing: -0.3px;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+mat-form-field {
+  width: 100%;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.mat-mdc-form-field-focus-overlay {
+  background-color: rgba(102, 126, 234, 0.05) !important;
+}
+
+.mdc-text-field--filled {
+  border-radius: 12px !important;
+  background-color: #f8f7ff !important;
+}
+
+.mdc-text-field input,
+.mdc-floating-label,
+.mat-mdc-input-element {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.mat-mdc-form-field.mat-focused .mdc-floating-label {
+  color: #667eea !important;
+}
+
+.mat-mdc-form-field.mat-focused .mdc-line-ripple::after {
+  border-bottom-color: #667eea !important;
+}
+
+.mat-error,
+.mat-mdc-form-field-error {
+  font-size: 0.82rem;
+  color: #e53935;
+  font-weight: 400;
+  margin-top: 2px;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.radio-group {
+  background: #f8f7ff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 4px;
+}
+
+.radio-label {
+  display: block;
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.gender-radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mat-mdc-radio-button .mdc-label {
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px;
+}
+
+.mat-mdc-radio-button.mat-accent {
+  --mdc-radio-selected-focus-icon-color: #667eea;
+  --mdc-radio-selected-hover-icon-color: #667eea;
+  --mdc-radio-selected-icon-color: #667eea;
+  --mdc-radio-selected-pressed-icon-color: #667eea;
+}
+
+
+.slider-group {
+  background: #f8f7ff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slider-label {
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+mat-slider {
+  width: 100%;
+  --mdc-slider-active-track-color: #667eea;
+  --mdc-slider-inactive-track-color: #c5cae9;
+  --mdc-slider-handle-color: #667eea;
+  --mdc-slider-focus-handle-color: #764ba2;
+  --mdc-slider-hover-handle-color: #764ba2;
+  --mdc-slider-label-container-color: #667eea;
+}
+
+
+.mat-mdc-select-value,
+.mat-mdc-option {
+  font-family: 'Montserrat', sans-serif !important;
+  color: #1a1a2e;
+  font-weight: 500;
+}
+
+mat-slide-toggle {
+  --mdc-switch-selected-track-color: #667eea;
+  --mdc-switch-selected-handle-color: #ffffff;
+  --mdc-switch-selected-hover-track-color: #764ba2;
+  --mdc-switch-selected-focus-track-color: #764ba2;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.mat-mdc-slide-toggle .mdc-label {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+button[mat-raised-button] {
+  display: block;
+  width: 100%;
+  padding: 0.85rem !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  border-radius: 14px !important;
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  color: #fff !important;
+  letter-spacing: 0.5px;
+  font-family: 'Montserrat', sans-serif !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  border: none;
+  margin-top: 6px;
+}
+
+button[mat-raised-button]:hover:not([disabled]) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(102, 126, 234, 0.5) !important;
+}
+
+button[mat-raised-button][disabled] {
+  background: #ddd !important;
+  color: #aaa !important;
+  cursor: not-allowed;
+}
+
+p {
+  background: linear-gradient(135deg, #f8f7ff, #ede7f6);
+  padding: 1.2rem 1.4rem;
+  border-radius: 14px;
+  margin-top: 10px;
+  line-height: 1.8;
+  border-left: 5px solid #667eea;
+  font-size: 0.92rem;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+
+mat-slide-toggle,
+.radio-group,
+.slider-group {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+  .form-card {
+    padding: 28px 18px;
+    border-radius: 18px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .gender-radio-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
